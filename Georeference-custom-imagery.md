@@ -7,4 +7,5 @@
 * [Tutorial QGIS](http://www.qgistutorials.com/en/docs/3/georeferencing_basics.html)
 ### Koordinatenreferenzsystem Schweiz
 * [Swisstopo CH1903 LV03](https://www.swisstopo.admin.ch/de/wissen-fakten/geodaesie-vermessung/bezugsrahmen/lokal/lv95.html)
-* [Umrechner ](https://www.koordinaten-umrechner.de)
+* [Umrechner Longitude und Latitude in DMS Koordinaten](https://www.koordinaten-umrechner.de)
+DMS (degrees, minutes, seconds) -- Achtung X -Ost und Y- Nord, beim Umrechner ist es genau umgekehrt!
