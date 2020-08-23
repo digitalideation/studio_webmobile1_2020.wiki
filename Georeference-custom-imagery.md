@@ -5,6 +5,7 @@
 * [Alte Karten Schweiz, auch Städte](https://www.zumbo.ch/maps/)
 ### Georeferenzieren in QGis
 * [Tutorial QGIS](http://www.qgistutorials.com/en/docs/3/georeferencing_basics.html)
+* [Ergänzung zum Tutorial, Screenshots deutsche Version](assets/QGIS-Georef-Ergaenzung.pdf)
 ### Koordinatenreferenzsystem Schweiz
 * [Swisstopo CH1903 LV03](https://www.swisstopo.admin.ch/de/wissen-fakten/geodaesie-vermessung/bezugsrahmen/lokal/lv95.html)
 * [Umrechner Longitude und Latitude in DMS Koordinaten](https://www.koordinaten-umrechner.de)
