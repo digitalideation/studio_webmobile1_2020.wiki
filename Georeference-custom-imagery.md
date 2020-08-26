@@ -10,3 +10,5 @@
 * [Swisstopo CH1903 LV03](https://www.swisstopo.admin.ch/de/wissen-fakten/geodaesie-vermessung/bezugsrahmen/lokal/lv95.html)
 * [Umrechner Longitude und Latitude in DMS Koordinaten](https://www.koordinaten-umrechner.de)
 DMS (degrees, minutes, seconds) -- Achtung X -Ost und Y- Nord, beim Umrechner ist es genau umgekehrt!
+### Custom Style in Mapbox Studio
+* https://studio.mapbox.com/  -> new Style [Screenshots Workflow](assets/Mapbox-Custom-Style.pdf)
