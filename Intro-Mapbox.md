@@ -4,23 +4,25 @@ Mapbox Studio ist die Mapbox-Anwendung zur Verwaltung von Geodaten und zum Entwe
 Studio: https://studio.mapbox.com/ <br/>
 Manual: https://docs.mapbox.com/studio-manual/overview/ <br/><br/>
 
+## Custom Style über Mapbox Studio (D)
 ### Intro Tutorial 
 Create a custom style: https://docs.mapbox.com/help/tutorials/create-a-custom-style/
-
+### Quickstart Einbetten
+Access Token generieren: https://account.mapbox.com/access-tokens/ <br/>
+https://docs.mapbox.com/mapbox-gl-js/api/#quickstart<br/>
 ### Weitere Tutorials zu Mapbox Studio
 https://docs.mapbox.com/studio-manual/help/#tutorials
-
 ### Examples Studio
 https://docs.mapbox.com/studio-manual/examples/
 
-## Einbetten
+## Custom Style über Mapbox API (I)
+Create custom style: https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/
+### Examples API 
+https://docs.mapbox.com/mapbox-gl-js/example/
+
 ### Mapbox GL JS
 Mapbox GL JS ist eine JavaScript-Bibliothek, die WebGL zum Rendern interaktiver Karten aus Vektorkacheln und Mapbox-Stilen verwendet. <br/>
 https://docs.mapbox.com/mapbox-gl-js/api/<br/><br/>
 
-## Examples API 
-https://docs.mapbox.com/mapbox-gl-js/example/
 
-### Quickstart Einbetten
-Access Token generieren: https://account.mapbox.com/access-tokens/ <br/>
-https://docs.mapbox.com/mapbox-gl-js/api/#quickstart<br/>
+
