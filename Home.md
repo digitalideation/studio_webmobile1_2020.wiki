@@ -1,11 +1,18 @@
 # Projektbriefing
 ## «Maps and Stories»
-Sucht euch gemeinsam einen thematischen Trail und wandert/joggt/spaziert/biket diesen nach. Der Trail kann mit Sport verbunden sein, mit Sightseeing, Kultur, Botanik, Geschichte, Literatur etc.. Eine Auswahl von möglichen Ausgangspunkten für eure Recherche findet ihr unten. Zeichnet euren Trail als .gpx Track auf. Sammelt parallel dazu weitere Daten und Beobachtungen, zum Beispiel Geräusche, Bilder, Farben, Wörter. Eure Beobachtungen können mit dem ursprünglichen Thema des Tracks zu tun haben, sie können dieses aber auch bewusst kontrastieren. <br/><br/>
+Todo: <br/>
+Sucht euch gemeinsam einen thematischen Trail und wandert/joggt/spaziert/biket diesen nach. Der Trail kann mit Sport verbunden sein, mit Sightseeing, Kultur, Botanik, Geschichte, Literatur etc.. Eine Auswahl von möglichen Ausgangspunkten für eure Recherche findet ihr unten unter Themen Trails. Zeichnet euren Trail als .gpx Track auf. Sammelt parallel dazu weitere Daten und Beobachtungen, zum Beispiel Geräusche, Bilder, Farben, Wörter. Eure Beobachtungen können mit dem ursprünglichen Thema des Tracks zu tun haben, sucht aber auch solche, die dieses bewusst erweitern oder sogar kontrastieren. Ein Trail mit Ursprungsthema Sport könnte zum Beispiel mit Botanik verbunden werden. Oder eine Wanderung durch die Agglomeration könnte mit einem extremen Entdeckergeist gemacht werden – wie wenn die Agglomeration eine ganz fremde Zivilisation wäre. <br/><br/>
 
-Baut eine Web-Story rund um eurem Trail, eine interaktive Map soll Teil davon sein. Was möchtet ihr erzählen und wem? Möchtet ihr primär unterhalten, möchtet ihr etwas vermitteln, möchtet ihr die User animieren, den Trail selber zu erleben? In welchem Kontext bewegt sich der Trail? Stadt, Natur, Agglomeration? Was charakterisiert ihn? Höhendifferenz, Weitsicht, Verkehr, Wasser?<br/>
-Ihr könnt eigens gesammeltes und recherchiertes  Material (zum Beispiel Texte, Wegbeschreibungen) frei kombinieren. <br/><br/>
+Baut eine Web-Story rund um eurem Trail, eine Web Map soll Teil davon sein. <br/><br/>
 
-Designer: Findet eine passende visuelle Sprache für das Thema – führt dazu eine Bildrecherche durch. Bedenkt: der Landschafts- oder Stadtraum ist neben einem realen Raum auch eine kulturelle Projektionsfläche. Die Bergwelt wird visuell anders inszeniert als eine Metropole. Betrachtet Tourismusplakate aus dem Anfang des 20.Jahrhunderts, sucht Filme über Städte, vergleicht Kompositionen von alten/neuen Fotografien zu Sport, recherchiert Darstellungen aus Geografie und Datenvisualisierung etc., etc.. Gleichzeitig ist jede visuelle Darstellung eine Abstraktion, ein Auszug aus der Wirklichkeit – welchen Aspekt macht ihr sichtbar?<br/><br/>
+Story:<br/>
+Fragen, die euch für die Story leiten könnten sind Folgende: was möchtet ihr erzählen und wem? Möchtet ihr primär unterhalten, möchtet ihr etwas vermitteln, möchtet ihr die User animieren, den Trail selber zu erleben? In welchem Kontext bewegt sich der Trail? Stadt, Natur, Agglomeration? Was charakterisiert ihn? Höhendifferenz, Weitsicht, Verkehr, Wasser?<br/>
+Ihr könnt das eigens gesammelte und das bereits vorhandene Material (zum Beispiel Texte auf Websiten, Wegbeschreibungen) frei kombinieren. <br/><br/>
+
+Web Map:<br/>
+Wir werden euch eine Einführung in mapbox geben. mapbox kann auf verschiedene Ebenen konfiguriert werden – über die API oder über mapbox Studio, einen Editor. Einen Teil der Aufgabe wird darin bestehen, wie ihr eine Web Map konfiguriert – funktional, aber auch aus Sicht der Story und der Gestaltung. Jede Karte ist eine Abstraktion, ein Auszug aus der Wirklichkeit – welche Aspekte sind für euch wichtig? <br/>
+Es gibt wunderbare Storymaps aus dem Printbereich, Beispiele im Buch A map of the world oder Mind the map. Wie können uns diese Beispiele für Web Maps inspirieren?
+<br/><br/>
 
 ### Themen Trails
 * https://www.myswitzerland.com/
