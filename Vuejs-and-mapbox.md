@@ -8,7 +8,7 @@
 * Load a new stylesheet into your project.
 
 ## Add a gpx-track to your map using Contentful
-* Convert your track to GeoJson. You can use a tool like [To GeoJson](https://mapbox.github.io/togeojson/)
-* Add JSON field to your content type.
-* Copy the GeoJson into to the JSON field.
-* Access the contentful data in your Vue.js app and [display the GeoJson line](https://docs.mapbox.com/mapbox-gl-js/example/geojson-line/).
+* Extend a content type with a reference for a file where can put the gpx file.
+* Upload a gpx track file to your Contentful and link it in your content.
+* Display the track on your map using following [this guide](https://docs.mapbox.com/mapbox-gl-js/example/geojson-line/). You can use [this utility module](https://github.com/digitalideation/studio_webmobile1_2020/blob/master/vue-mapbox-sample-solution/src/modules/gpx-utilities.js) to extract the coordinates for Mapbox.
+* There is a [sample solution](https://github.com/digitalideation/studio_webmobile1_2020/tree/master/vue-mapbox-sample-solution).
