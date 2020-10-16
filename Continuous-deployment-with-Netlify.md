@@ -4,6 +4,7 @@ We use [Netlify](https://www.netlify.com/) to make our website public on the int
 
 ## Setup your project for continuous deployment with Netlify
 * Create an account. 
-* Connect your Github project.
+* Create a new site from Git.
+* Connect your Github project and configure the build steps.
 * Look at your new website online.
 
