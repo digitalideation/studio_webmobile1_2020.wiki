@@ -5,6 +5,15 @@ We use the [Contentful](https://www.contentful.com/) content management system (
 
 **Why don't we use a database instead?** Compared to a database (relational or NoSQL), a CMS already does a lot of work for us. It makes it easier to define our content and to add content without needing a lot of technical skills. It also provides help to manage media content such as images, which databases typically don't offer. For more complex applications, it can make sense to use a database instead or alongside a CMS.
 
+# Your tasks
+## Everyone
+In groups of 2-3 students create a content model and content for the following requirements: 
+**Show the commute to HSLU of each team member.**
+The includes at least a name and photo for each person in the team, the location of the start and destination for each commute, and for each place a name a photo. You can add more information if you want to. How would you split this into content types? Create the content types and add content for each member in the team.
+
+## Students focus I
+
+
 # Resources
 
 ## Getting started
