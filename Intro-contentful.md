@@ -1,0 +1,1 @@
+[Beginner's guide to Contentful](https://www.contentful.com/help/contentful-101/)
