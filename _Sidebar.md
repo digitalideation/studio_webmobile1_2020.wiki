@@ -6,4 +6,5 @@
       <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Georeference-custom-imagery">Georeference custom imagery</a></li>
     </ul>
  </li>
+  <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Intro-contentful">Contentful</a></li>
 </ul>
