@@ -6,6 +6,7 @@ We are using the JavaScript framework [Vue.js](https://vuejs.org/) in this class
 ## Vue.js Introduction
 * Work through the [official introduction](https://vuejs.org/v2/guide/index.html) to Vue.js.
 ## Vue.js Installation
+* Install [Git](https://git-scm.com/).
 * Install [Node.js](https://nodejs.org/en/).
 * Install [the Vue CLI](https://cli.vuejs.org/guide/installation.html)
 * Use Vue CLI to create a project. A recommend using the [GUI](https://cli.vuejs.org/guide/creating-a-project.html#using-the-gui). Choose the _boilerplate_ option.
@@ -19,6 +20,7 @@ We are using the JavaScript framework [Vue.js](https://vuejs.org/) in this class
 * Use [props](https://vuejs.org/v2/guide/components.html#Passing-Data-to-Child-Components-with-Props) to set person, start and destination from the Home view. 
 * Use [data properties](https://vuejs.org/v2/guide/instance.html#Data-and-Methods) on the Home view to pass person, start, and destination to the Commute component. Hardcode some sample data into the Home view.
 * Create at least two different commutes and display them. Here's how to render [lists](https://vuejs.org/v2/guide/list.html).
+* Push your project to Github.
 * You can find a sample solution here [here](https://github.com/digitalideation/studio_webmobile1_2020/tree/master/vue-sample-solution).
 
 
