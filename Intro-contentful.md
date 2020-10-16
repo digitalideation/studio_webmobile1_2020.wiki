@@ -3,6 +3,8 @@ We use the [Contentful](https://www.contentful.com/) content management system (
 
 **Why do we use a CMS?** It helps us decouple content (texts, images, etc.) from code. Designers and developers can work independently and still work together.
 
+**Why don't we use a database instead?** Compared to a database (relational or NoSQL), a CMS already does a lot of work for us. It makes it easier to define our content and to add content without needing a lot of technical skills. It also provides help to manage media content such as images, which databases typically don't offer. For more complex applications, it can make sense to use a database instead or alongside a CMS.
+
 
 * [Contentful Overview](https://www.contentful.com/help/contentful-overview/)
 * [Beginner's guide to Contentful](https://www.contentful.com/help/contentful-101/)
