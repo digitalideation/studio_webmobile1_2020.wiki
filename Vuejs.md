@@ -9,3 +9,12 @@ We are using the JavaScript framework [Vue.js](https://vuejs.org/) in this class
 * Install [Node.js](https://nodejs.org/en/).
 * Install [the Vue CLI](https://cli.vuejs.org/guide/installation.html)
 * Use Vue CLI to create a project. A recommend using the [GUI](https://cli.vuejs.org/guide/creating-a-project.html#using-the-gui). Choose the _boilerplate_ option.
+* Open the project in an IDE. I recommend [Visual Studio Code](https://code.visualstudio.com/)
+* Open a terminal and run `npm run serve` to start a server
+* Look at the project in browser
+
+## Get to know Vue.js
+
+## Integrate Contentful
+
+## Integrate Mapbox
