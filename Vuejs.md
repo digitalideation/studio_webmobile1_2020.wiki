@@ -1,2 +1,3 @@
 # Vue.js
 We are using the JavaScript framework [Vue.js](https://vuejs.org/) in this class. **Why do we use a JavaScript framework?** JavaScript frameworks help us structuring our code into components and provide ways for creating templates for our data. They manage the DOM and try to be more efficient by using a [virtual DOM](https://medium.com/js-dojo/whats-the-deal-with-vue-s-virtual-dom-3ed4fc0dbb20). They also provide tools for common problems in single-page-applications, such as routing. You don't need to use a JavaScript framework for every website you build, but for more complex websites and applications, they can be helpful.
+**Why do we use a Vue.js and not [insert your favourite framework here]?**
