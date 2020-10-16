@@ -6,3 +6,9 @@
 * Create a [lifecycle hook](https://vuejs.org/v2/guide/instance.html#Instance-Lifecycle-Hooks) for `mounted` and intialize a map.
 * Create an [access token](https://blog.mapbox.com/url-restrictions-for-access-tokens-5f7f7eb90092) for your your Netlify url and for localhost.
 * Load a new stylesheet into your project.
+
+## Add Gpx-Track to your map using Contentful
+* Convert your track to GeoJson. You can use a tool like [To GeoJson](https://mapbox.github.io/togeojson/)
+* Add JSON field to your content type.
+* Copy the GeoJson into to the JSON field.
+* Access the contentful data in your Vue.js app and [display the GeoJson line](https://docs.mapbox.com/mapbox-gl-js/example/geojson-line/).
