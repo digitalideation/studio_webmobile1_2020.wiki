@@ -33,4 +33,4 @@ We are using the JavaScript framework [Vue.js](https://vuejs.org/) in this class
 * Also display the photos.
 * You can find a sample solution here [here](https://github.com/digitalideation/studio_webmobile1_2020/tree/master/vue-contentful-sample-solution).
 
-## Integrate Mapbox
+
