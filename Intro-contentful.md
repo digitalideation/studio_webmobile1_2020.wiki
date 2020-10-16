@@ -1,5 +1,8 @@
 # Introduction
-We use the [Contentful](https://www.contentful.com/) content management system (CMS).
+We use the [Contentful](https://www.contentful.com/) content management system (CMS) in this class. Contentful is a **headless** CMS, which means that it only stores the content, but not the presentation. In a traditional CMSs like Wordpress we would also store presentation (templates) in the CMS. We don't do that in a headless CMS. Instead, the content is accessed over an API and we can choose our own technologie to display it. In our case, we will use Vue.js for that.
+
+**Why do we use a CMS?** It helps us decouple content (texts, images, etc.) from code. Designers and developers can work independently and still work together.
+
 
 * [Contentful Overview](https://www.contentful.com/help/contentful-overview/)
 * [Beginner's guide to Contentful](https://www.contentful.com/help/contentful-101/)
