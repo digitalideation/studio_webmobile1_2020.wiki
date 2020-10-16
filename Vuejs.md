@@ -3,3 +3,8 @@ We are using the JavaScript framework [Vue.js](https://vuejs.org/) in this class
 **Why are we using Vue.js and not [insert your favourite framework here]?** Vue.js has the reputation that is it easier to learn than React or Angular. We have also made the experience that design students can handle it well because the code looks familiar (HTML and CSS). It is also, next to Angular and React, commonly used in Switzerland judging from job descriptions for frontend or fullstack positions. Most employers don't ask for experience with a specific framework, but will accept any of the big three.
 
 # Your tasks
+## Vue.js Introduction
+* Work through the [official introduction](https://vuejs.org/v2/guide/index.html) to Vue.js.
+## Vue.js Installation
+* Install [Node.js](https://nodejs.org/en/).
+* Install [the Vue CLI](https://cli.vuejs.org/guide/installation.html)
