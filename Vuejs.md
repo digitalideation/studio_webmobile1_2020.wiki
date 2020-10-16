@@ -18,5 +18,6 @@ Create a component for showing a single commute. To make things simpler, you can
 
 
 ## Integrate Contentful
+Install contentful in your project `npm install -s contentful`.
 
 ## Integrate Mapbox
