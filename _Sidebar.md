@@ -8,6 +8,6 @@
  </li>
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Intro-contentful">Contentful</a></li>
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Vuejs">Vue.js JavaScript framework </a></li>
- <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Continuous-deployment-with-Netlify">Netlify Continuous Deployment </a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Continuous-deployment-with-Netlify">Continuous Deployment with Netlify </a></li>
 
 </ul>
