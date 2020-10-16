@@ -9,7 +9,7 @@ We use the [Contentful](https://www.contentful.com/) content management system (
 ## Everyone
 In groups of 2-3 students create a content model and content for the following requirements: 
 **Show the commute to HSLU of each team member.**
-The includes at least a name and photo for each person in the team, the location of the start and destination for each commute, and for each place a name a photo. You can add more information if you want to. What content types do you need? Create the content types and add content for each member in the team.
+It should include at a name and photo for each person in the team, the location of the start and destination for each commute, and for each location a name and a photo. You can add more information if you want to. What content types do you need? Create the content types and add content for each member in the team.
 
 ## Students focus I
 
