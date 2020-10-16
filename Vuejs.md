@@ -17,12 +17,18 @@ We are using the JavaScript framework [Vue.js](https://vuejs.org/) in this class
 * Create a component for showing a single commute. To make things simpler, you can start without Contentful and just show a String for the person, start and destination. 
 * Add the component to the Home view and delete the HelloWorld component. 
 * Use [props](https://vuejs.org/v2/guide/components.html#Passing-Data-to-Child-Components-with-Props) to set person, start and destination from the Home view. 
-* Use [data properties](https://vuejs.org/v2/guide/instance.html#Data-and-Methods) on the Home view to pass person, start, and destination to the Commute component.
+* Use [data properties](https://vuejs.org/v2/guide/instance.html#Data-and-Methods) on the Home view to pass person, start, and destination to the Commute component. Hardcode some sample data into the Home view.
 * Create at least two different commutes and display them. Here's how to render [lists](https://vuejs.org/v2/guide/list.html).
 * You can find a sample solution here [TODO].
 
 
 ## Integrate Contentful
-Install contentful in your project `npm install -s contentful`.
+* Install contentful in your project `npm install -s contentful`. 
+* Create a [module](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules) for Contentful where you create and export a contentful client.
+* Import the client into your Home view.
+* In your Home view, create a [lifecycle hook](https://vuejs.org/v2/guide/instance.html#Instance-Lifecycle-Hooks) for `ready` and get the data from Contentful to replace the harcoded data.
+* Update your Commutes component to work with the data from Contentful.
+* Also display the photos.
+* You can find a sample solution here [TODO].
 
 ## Integrate Mapbox
