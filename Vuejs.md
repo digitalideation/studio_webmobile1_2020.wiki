@@ -14,6 +14,8 @@ We are using the JavaScript framework [Vue.js](https://vuejs.org/) in this class
 * Look at the project in browser
 
 ## Get to know Vue.js
+Create a component for showing a single commute. To make things simpler, you can start without Contentful and just show a String for the person, start and destination. Add the component to the Home view and delete the HelloWorld component. Use [props](https://vuejs.org/v2/guide/components.html#Passing-Data-to-Child-Components-with-Props) to set person, start and destination from the Home view.
+
 
 ## Integrate Contentful
 
