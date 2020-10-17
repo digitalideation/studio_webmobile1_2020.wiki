@@ -7,8 +7,9 @@ Studio: https://studio.mapbox.com/ <br/>
 Manual: https://docs.mapbox.com/studio-manual/overview/ <br/><br/>
 
 ## Custom Style über Mapbox Studio (D)
-### Intro Tutorial 
-This guide will walk through how to create a custom style in the Mapbox Studio style editor. The Mapbox Studio Monochrome style is customizable, which lets you create a map style that conforms to your company's branding. This tutorial will show you how to customize the Mapbox Monochrome style by changing colors, fonts, and labels. After you have completed the tutorial, you will have created a map style that reflects the Mapbox brand colors at any zoom level and at any place across the world.<br/>
+### Intro Tutorial durcharbeiten
+In diesem Tutorial erfahrt ihr, wie ihr einen benutzerdefinierten Stil im Mapbox Studio-Style-Editor erstellen. Der Mapbox Studio Monochrom-Stil ist anpassbar, wodurch ihr einen Kartenstil erstellen können, der mit dem Branding deines Projekts übereinstimmt. In diesem Tutorial erfahrst du, wie du den Mapbox Monochrome-Stil durch Ändern von Farben, Schriftarten und Beschriftungen anpassen können. Nachdem du das Tutorial abgeschlossen hast, wirst du einen Kartenstil erstellt haben, der die Mapbox-Markenfarben in jeder Zoomstufe und an jedem Ort der Welt widerspiegelt.
+<br/>
 Create a custom style: https://docs.mapbox.com/help/tutorials/create-a-custom-style/
 ### Quickstart Einbetten
 Access Token generieren: https://account.mapbox.com/access-tokens/ <br/>
@@ -18,8 +19,13 @@ https://docs.mapbox.com/studio-manual/help/#tutorials
 ### Examples Studio
 https://docs.mapbox.com/studio-manual/examples/
 
-## Custom Style über Mapbox API (I)
-A Mapbox style is a document that defines the visual appearance of a map: what data to draw, the order to draw it in, and how to style the data when drawing it. A style document is a JSON object with specific root level and nested properties. 
+## Tutorial Custom Style über Mapbox API (I)
+### Intro Tutorial durcharbeiten
+Ein Mapbox-Stil ist ein Dokument, das das visuelle Erscheinungsbild einer Karte definiert: welche Daten gezeichnet werden sollen, die Reihenfolge, in der sie eingezeichnet werden sollen, und wie die Daten beim Zeichnen zu gestalten sind. Ein Stildokument ist ein JSON-Objekt mit einer bestimmten Stammebene und verschachtelten Eigenschaften. Die Zielgruppe dieser Spezifikation umfasst:
+
+Fortgeschrittene Designer und Kartographen, die Stile von Hand schreiben möchten, anstatt Mapbox Studio zu verwenden.
+Entwickler, die stilbezogene Funktionen von Mapbox GL JS oder des Mapbox Maps SDK für Android verwenden.
+Autoren von Software, die Mapbox-Stile generiert oder verarbeitet. 
 Create custom style: https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/
 ### Examples API 
 https://docs.mapbox.com/mapbox-gl-js/example/
