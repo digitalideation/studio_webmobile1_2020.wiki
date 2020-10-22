@@ -14,5 +14,5 @@ Once your vector tiles are ready, you can add them to a new or existing style. F
 * Chose line as type (default fill)
 * Go to style and edit style
 <br/>
-Embed style example: https://github.com/digitalideation/studio_webmobile1_2020/blob/master/mapbox-standalone-examples/exp-5.html<br/>
-Read the track from the file and embed it using the API: https://github.com/digitalideation/studio_webmobile1_2020/blob/master/mapbox-standalone-examples/exp-6.html
+Embed style example: [https://github.com/digitalideation/studio_webmobile1_2020/blob/master/mapbox-standalone-examples/exp-5.html](https://github.com/digitalideation/studio_webmobile1_2020/blob/master/mapbox-standalone-examples/exp-5.html)<br/>
+Read the track from the file and embed it using the API: [https://github.com/digitalideation/studio_webmobile1_2020/blob/master/mapbox-standalone-examples/exp-6.html](https://github.com/digitalideation/studio_webmobile1_2020/blob/master/mapbox-standalone-examples/exp-6.html)
