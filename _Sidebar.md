@@ -4,6 +4,7 @@
    
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Intro-mapbox">Styling Mapbox</a></li>
       <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Georeference-custom-imagery">Georeference custom imagery</a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Mapbox-Studio-Add-Data">Mapbox Studio add Data</a></li>
     
  </li>
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Intro-contentful">Contentful</a></li>
