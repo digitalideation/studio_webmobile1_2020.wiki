@@ -20,7 +20,6 @@
 - [Sharing your changes with the team](#sharing-your-changes-with-the-team)
   
 ## Our techstack - a short introduction
-![Techstack](../wiki/assets/techstack.png "Techstack")
 
 ### Contentful
 We use [Contentful](https://www.contentful.com/) as our content management system (CMS). In the CMS you can manage any content that is used in your application, for example images and text, but also coordinates for the map. Having a CMS means we don't have to change the code just to add a new image or change a text. Learn more about Contentful in their [Beginner's guide](https://www.contentful.com/r/knowledgebase/contentful-101/).
@@ -29,9 +28,12 @@ We use [Contentful](https://www.contentful.com/) as our content management syste
 Many modern web application are written in a JavaScript framework like [Vue.js](https://vuejs.org/). These framework try to make it easier for developers to create user interfaces. Vue.js is similar to React and Angular, but has a reputation of being easy to learn. We also use [Sass](https://sass-lang.com/) which is an extension of CSS.
 
 ### Netlify
+![Netlify](../wiki/assets/netlify.PNG)
 To make your application available to people on the internet, you have to run a web server somewhere. We use [Netlify](https://www.netlify.com/) which makes it really easy to deploy our code from Github.
  
 ### Dev Server
+![Local Setup](../wiki/assets/local.PNG)
+
 While you are working on your project, it would be inconvenient if you had to send all your changes to Netlify to see if your code works. For that reason we use a local development server that runs on your machine. 
 
 ### Git and Github
