@@ -12,10 +12,10 @@
   - [Get a Github account](#get-a-github-account)
   - [Clone the project from Github](#clone-the-project-from-github)
   - [Install the project dependencies](#install-the-project-dependencies)
-- [Looking at the project in the browser](#looking-at-the-project-in-the-browser)
-- [Getting to know VS Code and Project](#getting-to-know-vs-code-and-project)
-- [Changing the style](#changing-the-style)
-- [Sharing your changes with the team](#sharing-my-changes-with-the-my-team)
+  - [Looking at the project in the browser](#looking-at-the-project-in-the-browser)
+  - [Getting to know VS Code and Project](#getting-to-know-vs-code-and-project)
+  - [Changing the style](#changing-the-style)
+  - [Sharing your changes with the team](#sharing-my-changes-with-the-my-team)
   
 ## Our techstack - a short introduction
 ![Techstack](/public/techstack.png "Techstack")
@@ -32,11 +32,15 @@ To make your application available to people on the internet, you have to run a 
 ### Dev Server
 While you are working on your project, it would be inconvenient if you had to send all your changes to Netlify to see if your code works. For that reason we use a local development server that runs on your machine. 
 
-
 ### Git and Github
 Git helps us to work with other people on the same project by providing version control. But even if you work alone, it is good to use version control. It allows you to go back to a working state, if you mess something up. Git can be quite complex to use, but we will start with the basics in this class. It is integrated in the IDE that we will use, so you don't have to use the command line if you don't want to. A project in Git is called a repository.
 There are many tutorial for how to use Git, for example [this one](https://www.atlassian.com/git/tutorials).
 We store our Git repositories here on [Github](https://github.com/). Github can be connected to Heroku so that whenever you push a change to Github, Heroku deploys your new code.
+
+## Understanding the project structure
+### VS Code
+We recommend Visual Studio Code to write your code, but you are free to use your preferred editor or IDE. If you are new to VS Codeo have a look at this [introduction to VS Code](https://code.visualstudio.com/docs/getstarted/userinterface).
+### Understanding the project structure
 
 ## Your task
 The goal of the following steps is to have to project set up on your machine so you can start working.
@@ -76,9 +80,6 @@ The project uses libraries (like Vue.js) that have to downloaded and installed.
 * Open the  URL in a browser.
 * **TADA!**
 
-## Getting to know VS Code and Project
-We will look at VS Code and project together in the class. You can also have a look at this [introduction to VS Code](https://code.visualstudio.com/docs/getstarted/userinterface).
-* Install the Vue.js plugin.
 
 ## Changing the style
 * In the project open the file *App.vue*
