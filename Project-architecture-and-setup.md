@@ -1,21 +1,23 @@
-# Project architecture and setup <!-- omit in toc --> 
 - [Our techstack - a short introduction](#our-techstack---a-short-introduction)
   - [Contentful](#contentful)
   - [Vue.js and Sass](#vuejs-and-sass)
-  - [Netlify](#Netlify)
+  - [Netlify](#netlify)
   - [Dev Server](#dev-server)
   - [Git and Github](#git-and-github)
-- [Your Task](#your-task)
+- [Understanding the project structure](#understanding-the-project-structure)
+  - [VS Code](#vs-code)
+  - [Folder structure](#folder-structure)
+  - [A .vue file](#a-vue-file)
+- [Your task](#your-task)
   - [Install Git](#install-git)
   - [Install Node.js](#install-nodejs)
   - [Install Visual Studio Code](#install-visual-studio-code)
   - [Get a Github account](#get-a-github-account)
   - [Clone the project from Github](#clone-the-project-from-github)
   - [Install the project dependencies](#install-the-project-dependencies)
-  - [Looking at the project in the browser](#looking-at-the-project-in-the-browser)
-  - [Getting to know VS Code and Project](#getting-to-know-vs-code-and-project)
-  - [Changing the style](#changing-the-style)
-  - [Sharing your changes with the team](#sharing-my-changes-with-the-my-team)
+- [Looking at the project in the browser](#looking-at-the-project-in-the-browser)
+- [Changing the style](#changing-the-style)
+- [Sharing your changes with the team](#sharing-your-changes-with-the-team)
   
 ## Our techstack - a short introduction
 ![Techstack](/public/techstack.png "Techstack")
@@ -39,8 +41,16 @@ We store our Git repositories here on [Github](https://github.com/). Github can 
 
 ## Understanding the project structure
 ### VS Code
-We recommend Visual Studio Code to write your code, but you are free to use your preferred editor or IDE. If you are new to VS Codeo have a look at this [introduction to VS Code](https://code.visualstudio.com/docs/getstarted/userinterface).
-### Understanding the project structure
+We recommend Visual Studio Code for writing your code, but you are free to use your preferred editor or IDE. If you are new to VS Code have a look at this [introduction to VS Code](https://code.visualstudio.com/docs/getstarted/userinterface).
+### Folder structure
+![Folders](/assets/folders.PNG)
+
+The most important files are all in the *src* folder. The file *App.vue* is the main file. It also contains the css of the project. If you add styles here, they will apply to the whole project. The *views* folder contains the individual pages of the project. With Vue.js we can create our components, these are like custom made HTML elements that can be reused in the project. They belong into the *components* folder. Style that you write for a component only apply to the component.
+
+### A .vue file
+![Vue file](/assets/Commute.Vue.PNG)
+A .vue file is a bit like an HTML file. In addition to HTML, it can also contain JavaScript and CSS.
+
 
 ## Your task
 The goal of the following steps is to have to project set up on your machine so you can start working.
