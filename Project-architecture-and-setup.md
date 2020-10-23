@@ -5,7 +5,7 @@
   - [Netlify](#Netlify)
   - [Dev Server](#dev-server)
   - [Git and Github](#git-and-github)
-- [Getting started with the project](#getting-started-with-the-project)
+- [Your Task](#your.task)
   - [Install Git](#install-git)
   - [Install Node.js](#install-nodejs)
   - [Install Visual Studio Code](#install-visual-studio-code)
