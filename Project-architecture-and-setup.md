@@ -40,7 +40,10 @@ While you are working on your project, it would be inconvenient if you had to se
 ### Git and Github
 Git helps us to work with other people on the same project by providing version control. But even if you work alone, it is good to use version control. It allows you to go back to a working state, if you mess something up. Git can be quite complex to use, but we will start with the basics in this class. It is integrated in the IDE that we will use, so you don't have to use the command line if you don't want to. A project in Git is called a repository.
 There are many tutorial for how to use Git, for example [this one](https://www.atlassian.com/git/tutorials).
-We store our Git repositories here on [Github](https://github.com/). Github can be connected to Heroku so that whenever you push a change to Github, Heroku deploys your new code.
+We store our Git repositories here on [Github](https://github.com/). Github can be connected to Netlify so that whenever you push a change to Github, Netlify deploys your new code.
+
+![Deployment](../wiki/assets/deployment.png)
+
 
 ## Understanding the project structure
 ### VS Code
