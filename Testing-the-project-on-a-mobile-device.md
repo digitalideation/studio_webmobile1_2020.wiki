@@ -1,4 +1,4 @@
-# Testing the project on a mobile device
+Testing the project on a mobile device
 If you are developing your project for a mobile device, you should do most of your testing on a mobile device. You have several options.
 
 ## Device emulation on the desktop
