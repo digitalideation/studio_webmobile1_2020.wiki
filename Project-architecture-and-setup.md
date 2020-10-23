@@ -15,7 +15,7 @@
 - [Looking at the project in the browser](#looking-at-the-project-in-the-browser)
 - [Getting to know VS Code and Project](#getting-to-know-vs-code-and-project)
 - [Changing the style](#changing-the-style)
-- [Sharing my changes with the my team](#sharing-my-changes-with-the-my-team)
+- [Sharing your changes with the team](#sharing-my-changes-with-the-my-team)
   
 ## Our techstack - a short introduction
 ![Techstack](/public/techstack.png "Techstack")
@@ -86,10 +86,10 @@ We will look at VS Code and project together in the class. You can also have a l
 * Make some changes to the CSS, for example, change the background-color
 * Have a look at the application in the browser.
 
-## Sharing your changes with your team
+## Sharing your changes with the team
 Git tracks your changes and VS code displays this information. Now that you have changed the project, you should see a blue icon with a number on the right.
 
-![Git changes](/public/changes.PNG)
+![Git changes](/assets/changes.PNG)
 
 * Go the source control view (by clicking on the icon)
 * Here you can see all the files that have changed or have been added/removed.
@@ -99,7 +99,7 @@ Git tracks your changes and VS code displays this information. Now that you have
 * Add a message. This helps your team mates (and yourself in the future) understand why you made changes. 
 * Commit your changes by pressing the checkmark button. Or changes are now commited to your local Git repository, which is on your computer.
 * To share the changes with your team and to pull in new changes from your team, press the Synchronize button at the bottom of the screen 
-![Git synchronize](/public/sync.PNG)
+![Git synchronize](/assets/sync.PNG)
 * Remember to regularly pull in changes from your team.
 * If you and your team mate change the same piece of code, there can be conflicts that need to be merged. VS Code also helps us with that. You will have to decide, which changes you want to take from which user. 
 
