@@ -28,11 +28,12 @@ We use [Contentful](https://www.contentful.com/) as our content management syste
 Many modern web application are written in a JavaScript framework like [Vue.js](https://vuejs.org/). These framework try to make it easier for developers to create user interfaces. Vue.js is similar to React and Angular, but has a reputation of being easy to learn. We also use [Sass](https://sass-lang.com/) which is an extension of CSS.
 
 ### Netlify
-![Netlify](../wiki/assets/netlify.PNG)
+![Netlify](../wiki/assets/netlify.png)
+
 To make your application available to people on the internet, you have to run a web server somewhere. We use [Netlify](https://www.netlify.com/) which makes it really easy to deploy our code from Github.
  
 ### Dev Server
-![Local Setup](../wiki/assets/local.PNG)
+![Local Setup](../wiki/assets/local.png)
 
 While you are working on your project, it would be inconvenient if you had to send all your changes to Netlify to see if your code works. For that reason we use a local development server that runs on your machine. 
 
