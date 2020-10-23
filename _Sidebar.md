@@ -11,6 +11,6 @@
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Vuejs">Vue.js JavaScript framework </a></li>
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Continuous-deployment-with-Netlify">Continuous Deployment with Netlify </a></li>
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Vuejs-and-mapbox">Vue.js and Mapbox </a></li>
- <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/mobile-device">Testing the project on a mobile device</a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Testing-the-project-on-a-mobile-device">Testing the project on a mobile device</a></li>
 
 </ul>
