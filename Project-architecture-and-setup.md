@@ -20,7 +20,7 @@
 - [Sharing your changes with the team](#sharing-your-changes-with-the-team)
   
 ## Our techstack - a short introduction
-![Techstack](../assets/techstack.png "Techstack")
+![Techstack](../wiki/assets/techstack.png "Techstack")
 
 ### Contentful
 We use [Contentful](https://www.contentful.com/) as our content management system (CMS). In the CMS you can manage any content that is used in your application, for example images and text, but also coordinates for the map. Having a CMS means we don't have to change the code just to add a new image or change a text. Learn more about Contentful in their [Beginner's guide](https://www.contentful.com/r/knowledgebase/contentful-101/).
@@ -43,12 +43,12 @@ We store our Git repositories here on [Github](https://github.com/). Github can 
 ### VS Code
 We recommend Visual Studio Code for writing your code, but you are free to use your preferred editor or IDE. If you are new to VS Code have a look at this [introduction to VS Code](https://code.visualstudio.com/docs/getstarted/userinterface).
 ### Folder structure
-![Folders](../assets/folders.PNG)
+![Folders](../wiki/assets/folders.PNG)
 
 The most important files are all in the *src* folder. The file *App.vue* is the main file. It also contains the css of the project. If you add styles here, they will apply to the whole project. The *views* folder contains the individual pages of the project. With Vue.js we can create our components, these are like custom made HTML elements that can be reused in the project. They belong into the *components* folder. Style that you write for a component only apply to the component.
 
 ### A .vue file
-![Vue file](../assets/Commute.Vue.PNG)
+![Vue file](../wiki/assets/Commute.Vue.PNG)
 A .vue file is a bit like an HTML file. In addition to HTML, it can also contain JavaScript and CSS.
 
 
@@ -100,7 +100,7 @@ The project uses libraries (like Vue.js) that have to downloaded and installed.
 ## Sharing your changes with the team
 Git tracks your changes and VS code displays this information. Now that you have changed the project, you should see a blue icon with a number on the right.
 
-![Git changes](../assets/changes.PNG)
+![Git changes](../wiki/assets/changes.PNG)
 
 * Go the source control view (by clicking on the icon)
 * Here you can see all the files that have changed or have been added/removed.
@@ -110,7 +110,7 @@ Git tracks your changes and VS code displays this information. Now that you have
 * Add a message. This helps your team mates (and yourself in the future) understand why you made changes. 
 * Commit your changes by pressing the checkmark button. Or changes are now commited to your local Git repository, which is on your computer.
 * To share the changes with your team and to pull in new changes from your team, press the Synchronize button at the bottom of the screen 
-![Git synchronize](../assets/sync.PNG)
+![Git synchronize](../wiki/assets/sync.PNG)
 * Remember to regularly pull in changes from your team.
 * If you and your team mate change the same piece of code, there can be conflicts that need to be merged. VS Code also helps us with that. You will have to decide, which changes you want to take from which user. 
 
