@@ -38,7 +38,7 @@ Git helps us to work with other people on the same project by providing version 
 There are many tutorial for how to use Git, for example [this one](https://www.atlassian.com/git/tutorials).
 We store our Git repositories here on [Github](https://github.com/). Github can be connected to Heroku so that whenever you push a change to Github, Heroku deploys your new code.
 
-## Getting started with the project
+## Your task
 The goal of the following steps is to have to project set up on your machine so you can start working.
 
 ### Install Git
