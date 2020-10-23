@@ -1,4 +1,4 @@
-# Getting started in Studio Web/Mobile 2019 <!-- omit in toc --> 
+# Project architecture and setup <!-- omit in toc --> 
 - [Our techstack - a short introduction](#our-techstack---a-short-introduction)
   - [Contentful](#contentful)
   - [Vue.js and Sass](#vuejs-and-sass)
