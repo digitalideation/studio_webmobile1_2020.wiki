@@ -55,6 +55,7 @@ The most important files are all in the *src* folder. The file *App.vue* is the 
 
 ### A .vue file
 ![Vue file](../wiki/assets/Commute.Vue.PNG)
+
 A .vue file is a bit like an HTML file. In addition to HTML, it can also contain JavaScript and CSS.
 
 
