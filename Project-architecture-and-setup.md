@@ -88,7 +88,7 @@ The goal of the following steps is to have to project set up on your machine so 
 
 ### Install the project dependencies
 The project uses libraries (like Vue.js) that have to downloaded and installed.
-* Change into the project folder: *$ cd <project folder name>*
+* Change into the project folder: *$ cd project-folder-name*
 * Run the following command: *$ npm install*
 
 ## Looking at the project in the browser
