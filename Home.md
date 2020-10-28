@@ -12,7 +12,7 @@ Ihr könnt das eigens gesammelte und das bereits vorhandene Material (zum Beispi
 Web Map:<br/>
 Wir werden euch eine Einführung in mapbox geben. mapbox kann auf verschiedene Ebenen konfiguriert werden – über die API oder über mapbox Studio, einen Editor. Einen Teil der Aufgabe wird darin bestehen, wie ihr eine Web Map konfiguriert – funktional, aber auch aus Sicht der Story und der Gestaltung. Jede Karte ist eine Abstraktion, ein Auszug aus der Wirklichkeit – welche Aspekte sind für euch wichtig? <br/>
 Es gibt wunderbare Storymaps aus dem Printbereich, Beispiele im Buch A map of the world  oder Mind the map. Wie können uns diese Beispiele für Web Maps inspirieren? Material siehe Illias -> Modulunterlagen, Scans-A-Map-of-the-World<br/><br/>
-**Titel:	A Map of the World (updated version)**<br/>
+
 **Titel:	A Map of the World (updated version)**<br/>
 Untertitel:	The World According to Illustrators and Storytellers<br/>
 Editor:	<br/>
@@ -20,7 +20,6 @@ Antonis Antoniou<br/>
 Robert Klanten<br/>
 Lincoln Dexter<br/>
 ISBN:	978-3-89955-881-4<br/><br/>
-**Titel:	A Map of the World (updated version)**<br/>
 **Titel: Mind the Map: Creative Mapmaking and Cartography**
 Editor:	<br/>
 Antonis Antoniou<br/>
