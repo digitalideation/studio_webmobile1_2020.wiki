@@ -34,4 +34,14 @@ Es gibt wunderbare Storymaps aus dem Printbereich, Beispiele im Buch A map of th
 * https://mappa.js.org/  (2D)
 * https://github.com/exif-js/exif-js (Metadaten Bilder)
 
+### Projekte
+* https://storytelling.nzz.ch/2015/matterhorn/
+* https://bear71vr.nfb.ca
+* https://twitter.com/robhawkes
+* https://blog.mapbox.com/ 
+
+### Arbeiten von Raluca Nicola 
+* https://ralucanicola.github.io/JSAPI_demos/ridgeline-3D/
+* https://twitter.com/nicolaraluk/status/1278769621961773057 
+
 
