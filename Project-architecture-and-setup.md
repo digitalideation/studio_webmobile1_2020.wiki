@@ -20,7 +20,6 @@
 - [Sharing your changes with the team](#sharing-your-changes-with-the-team)
   
 ## Our techstack - a short introduction
-![Techstack](../wiki/assets/techstack.png "Techstack")
 
 ### Contentful
 We use [Contentful](https://www.contentful.com/) as our content management system (CMS). In the CMS you can manage any content that is used in your application, for example images and text, but also coordinates for the map. Having a CMS means we don't have to change the code just to add a new image or change a text. Learn more about Contentful in their [Beginner's guide](https://www.contentful.com/r/knowledgebase/contentful-101/).
@@ -29,15 +28,22 @@ We use [Contentful](https://www.contentful.com/) as our content management syste
 Many modern web application are written in a JavaScript framework like [Vue.js](https://vuejs.org/). These framework try to make it easier for developers to create user interfaces. Vue.js is similar to React and Angular, but has a reputation of being easy to learn. We also use [Sass](https://sass-lang.com/) which is an extension of CSS.
 
 ### Netlify
+![Netlify](../wiki/assets/netlify.png)
+
 To make your application available to people on the internet, you have to run a web server somewhere. We use [Netlify](https://www.netlify.com/) which makes it really easy to deploy our code from Github.
  
 ### Dev Server
+![Local Setup](../wiki/assets/local.png)
+
 While you are working on your project, it would be inconvenient if you had to send all your changes to Netlify to see if your code works. For that reason we use a local development server that runs on your machine. 
 
 ### Git and Github
 Git helps us to work with other people on the same project by providing version control. But even if you work alone, it is good to use version control. It allows you to go back to a working state, if you mess something up. Git can be quite complex to use, but we will start with the basics in this class. It is integrated in the IDE that we will use, so you don't have to use the command line if you don't want to. A project in Git is called a repository.
 There are many tutorial for how to use Git, for example [this one](https://www.atlassian.com/git/tutorials).
-We store our Git repositories here on [Github](https://github.com/). Github can be connected to Heroku so that whenever you push a change to Github, Heroku deploys your new code.
+We store our Git repositories here on [Github](https://github.com/). Github can be connected to Netlify so that whenever you push a change to Github, Netlify deploys your new code.
+
+![Deployment](../wiki/assets/deployment.png)
+
 
 ## Understanding the project structure
 ### VS Code
@@ -49,6 +55,7 @@ The most important files are all in the *src* folder. The file *App.vue* is the 
 
 ### A .vue file
 ![Vue file](../wiki/assets/Commute.Vue.PNG)
+
 A .vue file is a bit like an HTML file. In addition to HTML, it can also contain JavaScript and CSS.
 
 
@@ -81,7 +88,7 @@ The goal of the following steps is to have to project set up on your machine so 
 
 ### Install the project dependencies
 The project uses libraries (like Vue.js) that have to downloaded and installed.
-* Change into the project folder: *$ cd <project folder name>*
+* Change into the project folder: *$ cd project-folder-name*
 * Run the following command: *$ npm install*
 
 ## Looking at the project in the browser
@@ -110,7 +117,9 @@ Git tracks your changes and VS code displays this information. Now that you have
 * Add a message. This helps your team mates (and yourself in the future) understand why you made changes. 
 * Commit your changes by pressing the checkmark button. Or changes are now commited to your local Git repository, which is on your computer.
 * To share the changes with your team and to pull in new changes from your team, press the Synchronize button at the bottom of the screen 
+
 ![Git synchronize](../wiki/assets/sync.PNG)
+
 * Remember to regularly pull in changes from your team.
 * If you and your team mate change the same piece of code, there can be conflicts that need to be merged. VS Code also helps us with that. You will have to decide, which changes you want to take from which user. 
 

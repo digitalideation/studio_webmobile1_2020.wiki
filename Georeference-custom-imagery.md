@@ -6,6 +6,9 @@
 ### Georeferenzieren in QGis
 * [Tutorial QGIS](http://www.qgistutorials.com/en/docs/3/georeferencing_basics.html)
 * [Ergänzung zum Tutorial, Screenshots deutsche Version](assets/QGIS-Georef-Ergaenzung.pdf)
+* Video Tutorial Step by Step deutsche Version, Teil 1: https://www.loom.com/share/02ad176d339d48cd98942335ca243992
+* Video Tutorial Step by Step deutsche Version, Teil 2: https://www.loom.com/share/f91e6c6c11f34bc5b170deeed0974aa8
+* Video Tutorial Step by Step deutsche Version, Teil 3: https://www.loom.com/share/eadc5e8c301b49ef874f90db6d96a4c7
 ### Koordinatenreferenzsystem Schweiz
 * [Swisstopo CH1903 LV03](https://www.swisstopo.admin.ch/de/wissen-fakten/geodaesie-vermessung/bezugsrahmen/lokal/lv95.html)
 * [Umrechner Longitude und Latitude in DMS Koordinaten](https://www.koordinaten-umrechner.de)
