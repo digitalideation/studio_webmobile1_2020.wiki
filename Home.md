@@ -56,4 +56,7 @@ ISBN-13 : 978-3899555882<br/>
 * https://ralucanicola.github.io/JSAPI_demos/ridgeline-3D/
 * https://twitter.com/nicolaraluk/status/1278769621961773057 
 
+### Beispiele Datenvisualisierung im Sport 
+* https://www.strava.com/
+* https://veloviewer.com/
 
