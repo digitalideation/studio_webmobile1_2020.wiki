@@ -7,7 +7,10 @@ Zudem gibt es einen Einblick in das Thema Projektion und eine Aufstellung der g�
 
 
 Dann lest ihr die <br/> **Präsentation von Mimi Onuha**: http://maptime.io/anatomy-of-a-web-map/  <br/>
-
-Sie gibt einen detaillierteren Einblick, wie Web Maps aus technologischer Sicht aufgebaut sind.<br/>
-Fasst zusammen: Könnt ihr die drei Etappen der Entwicklung von Web Maps ausmachen?<br/>
-Was ist der Unterschied von Tiles zu Vector Tiles?<br/>
+1. Teil der Präsentation bis Slide #88 <br/>
+Überblick und detaillierteren Einblick, wie Web Maps aus technologischer Sicht aufgebaut sind.<br/>
+2. Teil der Präsentation bis Slide #109 <br/>
+Exceptions zu Raster Tiles. Für uns interessant Vector Tiles.
+3. Teil der Präsentation ab #110 <br/>
+Where do I start? Entscheidungshilfen, wann welche Ebene von customization angesagt ist.
+(custom styles, data layers)
