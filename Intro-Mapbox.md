@@ -1,5 +1,5 @@
 ## Styling
-Mapbox bietet oft für dieselbe Aktion – hier das Erstellen eines custom styles – zwei verschiedene Zugänge an. Der eine Zugang erfolgt über einen Online Style Editor, Mapbox Studio. Der andere direkt über die API. <br/>
+Mapbox bietet oft für dieselbe Aktion – zum Beispiel das hinzufügen eines zusätzlichen Datalayers – zwei verschiedene Zugänge an. Der eine Zugang erfolgt über einen Online Style Editor, Mapbox Studio. Der andere direkt über die API. <br/>
 Die Tutorials hier sind gekennzeichnet, ob sie Code (API) beinhalten oder Mapbox Studio (noCode): https://docs.mapbox.com/help/tutorials/<br/>
 
 ### Mapbox Studio 
