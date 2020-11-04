@@ -36,7 +36,7 @@ https://docs.mapbox.com/mapbox-gl-js/example/
 Verwendung der API für statische Bilder<br/>
 Die Static Images API gibt statische Kartenbilder zurück, die aus Stilen generiert wurden. Die API akzeptiert Parameter, die definieren, wie das statische Bild aussehen wird. Ein optionaler Parameter, addLayer, ermöglicht es, dem statischen Bild zur Renderzeit einen Layer hinzuzufügen. Ein Vorteil des Hinzufügens eines Layers zur Renderzeit ist das Styling auf der Grundlage von Daten. Du kannst addLayer verwenden, wenn deine Daten dynamisch sind und du möchtest, dass die Karte den Zustand dieser Daten zu einem bestimmten Zeitpunkt widerspiegelt.<br/><br/>
 Tutorial durcharbeiten:<br/>
-
+https://docs.mapbox.com/help/tutorials/mapbox-gl-js-expressions/<br/>
 https://docs.mapbox.com/help/tutorials/static-images-style-params/
 
 
