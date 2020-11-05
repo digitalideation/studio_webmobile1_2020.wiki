@@ -1,5 +1,5 @@
 # QGIS und Mapbox
-Tutorial, um Handzeichnungen oder alte Karten zu georeferenzieren und in Mapbox einzubauen. Das Tutorial in Mapbox bezieht ein QGIS Tutorial mit ein. Den Direktlink findet ihr unten.<br/>
+Tutorial, um Handzeichnungen oder alte Karten zu georeferenzieren und in Mapbox einzubauen. Das Tutorial in Mapbox bezieht ein QGIS Tutorial mit ein. Den Direktlink zum QGIS Tutorial findet ihr auch unten.<br/>
 
 ***
 ## Tutorials
