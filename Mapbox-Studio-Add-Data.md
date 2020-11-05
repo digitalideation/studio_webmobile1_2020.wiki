@@ -15,6 +15,9 @@ Sobald deine Vektorkacheln fertig sind, kannst du sie zu einem neuen oder besteh
 * Linie als Typ wählen (der Standard ist Füllung)
 * Zu Stil wechseln und Stil bearbeiten
 <br/>
+
+***
+
 Beispiel, Track über Stil einbinden
 * [Link](/master/mapbox-standalone-examples/exp-5.html)
 <br/>
