@@ -1,7 +1,7 @@
 # GPX Track über Mapbox Studio hochladen
 Ein Tileset ist eine Sammlung von Raster- oder Vektordaten, die in ein einheitliches Gitter aus quadratischen Kacheln in 22 voreingestellten Zoomstufen aufgeteilt sind. <br/>
 Wie man Tilesets erstellt:<br/>
-Klickt auf Neues Tileset, um deinen Track hochzuladen. Mapbox rendert Vektorkacheln aus deinen Daten, so dass du daraus Stile erstellen kannst.
+Klickt auf Neues Tileset, um deinen Track hochzuladen. Mapbox rendert Vektorkacheln (Vector Tiles) aus deinen Daten, so dass du daraus Stile erstellen kannst.
 Wie man Tilesets verwendet: <br/>
 Sobald deine Vektorkacheln fertig sind, kannst du sie zu einem neuen oder bestehenden Stil hinzufügen. Öffne  zunächst deinen Stil im Stileditor. Als nächstes kannst du entweder eine neue Ebene mit diesem Tileset als Quelle erstellen, oder du kannst die Datenquelle einer bestehenden Ebene in dieses Tileset ändern. <br/>
 
