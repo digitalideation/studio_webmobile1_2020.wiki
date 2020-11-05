@@ -16,7 +16,7 @@ Sobald deine Vektorkacheln fertig sind, kannst du sie zu einem neuen oder besteh
 * Zu Stil wechseln und Stil bearbeiten
 <br/>
 Beispiel, Track über Stil einbinden
-* [Link](https://github.com/digitalideation/studio_webmobile1_2020/blob/master/mapbox-standalone-examples/exp-5.html)
+* [Link](/master/mapbox-standalone-examples/exp-5.html)
 <br/>
 Alternatives Beispiel – Track als Daten aus File einlesen und einbinden: 
 * [Link](https://github.com/digitalideation/studio_webmobile1_2020/blob/master/mapbox-standalone-examples/exp-6.html)
