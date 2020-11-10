@@ -66,3 +66,4 @@ ISBN-13 : 978-3899555882<br/>
 * https://www.nytimes.com/interactive/2019/12/30/us/2019-year-in-graphics.html#g-yearend-the%20environment
 * https://www.morgenpost.de/interaktiv/
 * https://www.theguardian.com/interactive
+* https://www.nzz.ch/visuals
