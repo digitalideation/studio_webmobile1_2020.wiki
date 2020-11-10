@@ -60,3 +60,9 @@ ISBN-13 : 978-3899555882<br/>
 * https://www.strava.com/
 * https://veloviewer.com/
 * https://www.relive.cc/
+
+### Storymaps in den Online Medien
+* https://www.nytimes.com/2020/04/26/travel/how-to-make-an-illustrated-map-in-8-steps.html
+* https://www.nytimes.com/interactive/2019/12/30/us/2019-year-in-graphics.html#g-yearend-the%20environment
+* https://www.morgenpost.de/interaktiv/
+* https://www.theguardian.com/interactive
