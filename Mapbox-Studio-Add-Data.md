@@ -28,3 +28,6 @@ Code Beispiele
 
 ## Tutorial Mapbox
 [https://docs.mapbox.com/help/tutorials/custom-markers-gl-js/](https://docs.mapbox.com/help/tutorials/custom-markers-gl-js/)
+
+## Weiterführend
+Track animieren: [https://docs.mapbox.com/mapbox-gl-js/example/animate-a-line/](https://docs.mapbox.com/mapbox-gl-js/example/animate-a-line/)
