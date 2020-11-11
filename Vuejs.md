@@ -38,3 +38,9 @@ If you don't want to publish your API keys on Github, you can look into using en
 * [Environment variables in Vue](https://cli.vuejs.org/guide/mode-and-env.html#environment-variables)
 * [Environment variables in Netlify](https://docs.netlify.com/configure-builds/environment-variables/#declare-variables)
 * [Keeping API Keys save](https://community.netlify.com/t/support-guide-how-do-i-keep-my-api-keys-tokens-safe-using-netlify-functions/293)
+
+
+# Adding SASS
+If your team wants to work with SASS, you can install it with `npm install -D sass-loader sass`
+
+Read more about it here: https://cli.vuejs.org/guide/css.html#pre-processors
